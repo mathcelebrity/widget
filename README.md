@@ -1,0 +1,2 @@
+# widget
+MathCelebrity Embeddable Widget
