@@ -1,6 +1,6 @@
 # MathCelebrity widget
 
-Puts the MathCelebrity math solver on your website: a problem box, a scientific keyboard with subject keys, and step-by-step solutions. It is free and needs no account and no key.
+Puts the MathCelebrity math solver on your website: a problem box, a scientific keyboard with subject keys, and step-by-step solutions. It is free for up to 1,000 solved problems a month on each website, and needs no account and no key. Above that, visitors get a link to solve the problem on MathCelebrity.
 
 **[Build your widget with a live preview](https://www.mathcelebrity.com/calculator-widget.php)**
 
