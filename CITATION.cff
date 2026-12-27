@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you refer to the MathCelebrity widget, please cite this software."
+title: "MathCelebrity Embeddable Math Widget"
+type: software
+authors:
+  - name: "MathCelebrity LLC"
+url: "https://github.com/mathcelebrity/widget"
+repository-code: "https://github.com/mathcelebrity/widget"
+abstract: "Script that places a MathCelebrity page in a frame on another website."
+keywords:
+  - mathematics
+  - widget
+  - javascript
+  - educational-technology
