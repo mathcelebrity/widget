@@ -6,7 +6,7 @@ authors:
   - name: "MathCelebrity LLC"
 url: "https://github.com/mathcelebrity/widget"
 repository-code: "https://github.com/mathcelebrity/widget"
-abstract: "Script that places a MathCelebrity page in a frame on another website."
+abstract: "Script that places the MathCelebrity math solver, with its keyboard and step-by-step solutions, on another website."
 keywords:
   - mathematics
   - widget
