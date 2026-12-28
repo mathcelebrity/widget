@@ -40,6 +40,10 @@ Paste this where the solver should appear. The height adjusts by itself.
 
 If it allows no frames either, link to `https://www.mathcelebrity.com/solver-widget.php`.
 
+## Install on Moodle
+
+The [MathCelebrity Math Assistant block](https://github.com/mathcelebrity/moodle) puts this solver in Moodle courses. [Download the newest release](https://github.com/mathcelebrity/moodle/releases/latest). It works with Moodle 4.5 to 5.3.
+
 ## Good to know
 
 - Load `widget.js` from mathcelebrity.com, not from a copy, so that you always have the current version.
